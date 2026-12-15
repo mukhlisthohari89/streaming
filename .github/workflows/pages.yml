@@ -28,9 +28,9 @@ jobs:
       - name: Prepare static Pages export
         run: |
           mkdir -p pages-site/assets
-          cp backend/resources/views/tvkita.blade.php pages-site/index.html
-          cp backend/public/assets/styles.css pages-site/assets/styles.css
-          cp backend/public/assets/app.js pages-site/assets/app.js
+          cp resources/views/tvkita.blade.php pages-site/index.html
+          cp public/assets/styles.css pages-site/assets/styles.css
+          cp public/assets/app.js pages-site/assets/app.js
           python3 - <<'PY'
           from pathlib import Path
 

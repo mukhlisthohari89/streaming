@@ -8,6 +8,13 @@
 /.codex
 /.agents
 /.claude
+backend/.agents
+backend/.claude
+backend/.codex
+backend/.mcp.json
+backend/AGENTS.md
+backend/CLAUDE.md
+backend/boost.json
 /.cursor/
 /.idea
 /.nova

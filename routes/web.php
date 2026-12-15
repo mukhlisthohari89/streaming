@@ -2,15 +2,10 @@
 
 use App\Http\Controllers\Admin\AdminSessionController;
 use App\Http\Controllers\Admin\IptvSourceController;
-use App\Http\Controllers\ChannelController;
-use App\Http\Controllers\DatabaseHealthController;
 use App\Http\Middleware\EnsureSuperAdmin;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'tvkita')->name('home');
-
-Route::get('/api/health/database', DatabaseHealthController::class)->name('api.health.database');
-Route::get('/api/channels', [ChannelController::class, 'index'])->name('api.channels.index');
 
 Route::prefix('/api/admin')->name('api.admin.')->group(function (): void {
     Route::post('/login', [AdminSessionController::class, 'store'])
