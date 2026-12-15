@@ -21,6 +21,7 @@ class ChannelResource extends JsonResource
             'short_code' => $this->short_code,
             'category' => $this->category,
             'logo_url' => $this->logo_url,
+            'stream_url' => $this->stream_url,
         ];
     }
 }
